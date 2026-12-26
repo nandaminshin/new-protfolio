@@ -28,7 +28,7 @@ const Hero = () => {
             </div>
             <div className="social-links">
                 <a
-                    href="/cv/Nanda_Min_Shin.pdf"
+                    href="/cv/Nanda_Min_Shin_Software_Engineer.pdf"
                     download
                 >
                     <Download />

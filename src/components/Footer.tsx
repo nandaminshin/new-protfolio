@@ -10,7 +10,7 @@ const Footer = () => {
                     LinkedIn
                 </a>
                 <a
-                    href="/cv/Nanda_Min_Shin.pdf"
+                    href="/cv/Nanda_Min_Shin_Software_Engineer.pdf"
                     download
                 >
                     Download CV
